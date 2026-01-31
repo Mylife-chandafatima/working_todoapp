@@ -1,0 +1,29 @@
+{
+  "tasks": {
+    "2": {
+      "id": 2,
+      "title": "Walk the dog",
+      "description": "Evening routine",
+      "status": "Complete"
+    },
+    "4": {
+      "id": 4,
+      "title": "Test CLI Task",
+      "description": "Testing the CLI interface",
+      "status": "Pending"
+    },
+    "5": {
+      "id": 5,
+      "title": "First Task",
+      "description": "This is my first task in the CLI app",
+      "status": "Complete"
+    },
+    "6": {
+      "id": 6,
+      "title": "Updated Second Task",
+      "description": "This is an updated description for the second task",
+      "status": "Pending"
+    }
+  },
+  "next_id": 7
+}
